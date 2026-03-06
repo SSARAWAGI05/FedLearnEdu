@@ -1,0 +1,5 @@
+Metric,Fixed DP (Mean ± Std),Adaptive DP (Mean ± Std),p-value,Cohen's d
+Early ROC AUC (Rounds 1-5),0.854 ± 0.017,0.875 ± 0.010,0.0559,1.41
+Final ROC AUC (Rounds 16-20),0.890 ± 0.006,0.878 ± 0.007,0.0295,1.67
+Early Flip Rate (%),15.82 ± 2.92,13.44 ± 2.37,0.2404,0.80
+Overall Flip Rate (%),13.00 ± 0.66,13.30 ± 0.50,0.4913,0.46
